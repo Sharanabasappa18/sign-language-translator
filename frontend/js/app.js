@@ -225,7 +225,6 @@ function speak(text) {
       speakWithBrowser(text);
     });
 }
-
 startBtn.addEventListener("click", startCamera);
 stopBtn.addEventListener("click", stopCamera);
 
@@ -242,5 +241,4 @@ speakBtn.addEventListener("click", () => {
 });
 
 languageSelect.addEventListener("change", sendConfig);
-
 init();
