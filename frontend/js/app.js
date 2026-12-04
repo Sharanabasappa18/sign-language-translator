@@ -133,7 +133,6 @@ function captureAndSend() {
     0.75
   );
 }
-
 async function startCamera() {
   try {
     stream = await navigator.mediaDevices.getUserMedia({
